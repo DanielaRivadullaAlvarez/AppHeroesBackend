@@ -1,3 +1,8 @@
+Backend de la AppHeroesSPA, desarrollado con NestJS + TypeScript.  
+Proporciona APIs para superhéroes, búsquedas y administración de favoritos.  
+Incluye pruebas unitarias y de integración con Vitest.  
+Desplegado en Render: [https://appheroesbackend.onrender.com](https://appheroesbackend.onrender.com)
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
